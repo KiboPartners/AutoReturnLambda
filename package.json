@@ -16,7 +16,7 @@
   "devDependencies": {
     "@types/aws-lambda": "^8.10.138",
     "@types/node": "^20.12.12",
-    "serverless-offline": "^8.2.0",
+    "serverless-offline": "^14.8.5",
     "typescript": "^5.4.5"
   },
   "keywords": [],
